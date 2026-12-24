@@ -1,6 +1,6 @@
 # Templates
 
-Copy one of these to start a new file, then replace every `<placeholder>`. Each follows the rules in [Best practices](04-best-practices.md).
+Copy one of these to start a new file, then replace every `<placeholder>`. Each follows the rules in [Best practices](05-best-practices.md).
 
 ## README
 

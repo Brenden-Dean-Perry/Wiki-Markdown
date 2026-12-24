@@ -99,6 +99,8 @@ flowchart LR
 ```
 ````
 
+[Diagrams and media](04-diagrams-and-media.md) has examples of each common diagram type, plus animated images and video.
+
 ## Math
 
 GitHub and many tools render LaTeX: `$E = mc^2$` inline, or `$$ ... $$` on its own lines for a display equation.

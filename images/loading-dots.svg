@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="30" viewBox="0 0 120 30" role="img" aria-labelledby="title">
+  <title id="title">Three dots that fade in and out one after another</title>
+  <style>
+    .dot { fill: #0969da; animation: pulse 1.2s ease-in-out infinite; }
+    .d2 { animation-delay: -1.0s; }
+    .d3 { animation-delay: -0.8s; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+    /* Respect the reader's operating-system setting for reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .dot { animation: none; opacity: 1; }
+    }
+  </style>
+  <circle class="dot" cx="30" cy="15" r="8"/>
+  <circle class="dot d2" cx="60" cy="15" r="8"/>
+  <circle class="dot d3" cx="90" cy="15" r="8"/>
+</svg>

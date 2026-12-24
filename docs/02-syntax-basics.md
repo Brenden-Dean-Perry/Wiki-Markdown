@@ -84,6 +84,8 @@ Same as a link with a leading `!`. The text in brackets is the alt text read by 
 
 Standard Markdown has no size option. Use an HTML `<img>` tag when you need a width: `<img src="logo.png" alt="Logo" width="200">`.
 
+Animated GIFs and SVGs use the same syntax. For animation, video and diagrams, see [Diagrams and media](04-diagrams-and-media.md).
+
 ## Blockquotes
 
 Start each line with `>`. Quotes can nest (`>>`) and can contain other Markdown.
