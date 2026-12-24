@@ -1,5 +1,7 @@
 # Diagrams and media
 
+[← Markdown wiki](../README.md) | [Previous: Extended syntax](03-extended-syntax.md) | [Next: Best practices →](05-best-practices.md)
+
 Markdown itself only knows text, links and still images. Everything on this page — diagrams, animations and video — comes from renderer features layered on top, so support varies more than for the syntax on earlier pages. Each section says where it works.
 
 ## Contents
@@ -447,4 +449,4 @@ See GitHub's [Creating diagrams](https://docs.github.com/en/get-started/writing-
 
 ---
 
-[← Back to wiki home](../README.md)
+[← Markdown wiki](../README.md) | [Previous: Extended syntax](03-extended-syntax.md) | [Next: Best practices →](05-best-practices.md)

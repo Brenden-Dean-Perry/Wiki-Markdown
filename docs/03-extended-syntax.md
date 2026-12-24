@@ -1,5 +1,7 @@
 # Extended syntax
 
+[← Markdown wiki](../README.md) | [Previous: Syntax basics](02-syntax-basics.md) | [Next: Diagrams and media →](04-diagrams-and-media.md)
+
 These elements come from GitHub Flavored Markdown (GFM) and common extensions. Check that your renderer supports each one before relying on it.
 
 | Feature | GitHub | GitLab | VS Code preview | MkDocs / Docusaurus |
@@ -126,7 +128,7 @@ Markdown has no built-in table of contents. Add one to any page with four or mor
 
 - [Installation](#installation)
 - [Configuration](#configuration)
-    - [Environment variables](#environment-variables)
+  - [Environment variables](#environment-variables)
 - [Troubleshooting](#troubleshooting)
 ```
 
@@ -166,4 +168,4 @@ Things that differ most often between dialects:
 
 ---
 
-[← Back to wiki home](../README.md)
+[← Markdown wiki](../README.md) | [Previous: Syntax basics](02-syntax-basics.md) | [Next: Diagrams and media →](04-diagrams-and-media.md)

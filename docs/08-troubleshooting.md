@@ -1,5 +1,7 @@
 # Troubleshooting
 
+[← Markdown wiki](../README.md) | [Previous: Templates](07-templates.md)
+
 Most rendering problems come from a missing blank line, wrong indentation, or a character Markdown treats as syntax. Find the symptom below; the fix is usually one keystroke.
 
 | Symptom | Cause | Fix |
@@ -34,4 +36,4 @@ Most rendering problems come from a missing blank line, wrong indentation, or a 
 
 ---
 
-[← Back to wiki home](../README.md)
+[← Markdown wiki](../README.md) | [Previous: Templates](07-templates.md)

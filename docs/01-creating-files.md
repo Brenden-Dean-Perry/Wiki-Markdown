@@ -1,5 +1,7 @@
 # Creating Markdown files
 
+[← Markdown wiki](../README.md) | [Next: Syntax basics →](02-syntax-basics.md)
+
 A Markdown file is a plain-text file saved with UTF-8 encoding and a `.md` extension. Any text editor can create one; the renderer (GitHub, a static site generator, a docs tool) turns it into HTML.
 
 ## File naming
@@ -14,9 +16,15 @@ A Markdown file is a plain-text file saved with UTF-8 encoding and a `.md` exten
 
 ## Encoding and line endings
 
-- Save as **UTF-8 without BOM** so emoji, accented letters and symbols render correctly.
-- Use **LF** line endings. On Windows, set `core.autocrlf` in Git or add a `.gitattributes` line: `*.md text eol=lf`.
-- End every file with a single newline.
+- Save as **UTF-8 without BOM**. UTF-8 makes emoji, accented letters and symbols render correctly. A **BOM** (byte order mark) is an invisible marker some Windows editors add to the start of a file; tools that expect front matter or an H1 on the first line can miss it, and some renderers show it as stray characters.
+- Use **LF** line endings. Windows editors default to **CRLF** (two characters at each line end) while macOS and Linux use **LF** (one). If contributors mix them, Git diffs show every line as changed. Add a `.gitattributes` file to the repository root so Git stores and checks out `.md` files with LF for everyone:
+
+  ```text
+  *.md text eol=lf
+  ```
+
+  Don't rely on `core.autocrlf` for this. It is a per-machine setting, and on Windows `core.autocrlf=true` converts files to CRLF on checkout, the opposite of what you want.
+- End every file with a single newline. Many tools expect it, and a missing one shows up as a "No newline at end of file" line in diffs.
 
 ## Starting a new file
 
@@ -47,22 +55,30 @@ Plain GitHub rendering shows front matter as a small table, so leave it out of f
 
 ## Folder layout for a wiki
 
-One topic per file, grouped into folders, with an index page per folder.
+This wiki uses the layout we follow for every topic wiki: a `README.md` home page, numbered pages in `docs/`, and images in `images/`.
 
 ```text
-docs/
-├── README.md            # wiki home and table of contents
-├── getting-started/
-│   ├── README.md
-│   └── installation.md
-├── guides/
-│   └── writing-style.md
-└── assets/
-    └── images/
+topic-name/
+├── README.md                # home page: intro and links to every page
+├── docs/
+│   ├── 01-first-page.md
+│   ├── 02-second-page.md
+│   └── 03-third-page.md
+└── images/
+    └── architecture.png
 ```
 
-- Store images in an `assets/images/` folder and link them with relative paths.
-- Link between pages with relative paths, e.g. `[Installation](getting-started/installation.md)`.
+- **Name the home page `README.md`.** GitHub shows a folder's `README.md` automatically when someone opens the folder.
+- **Number pages in reading order** with two digits (`01-`, `02-` … `10-`). Two digits keep `10` sorting after `09` instead of after `01`. When you add, remove or reorder a page, renumber the files and update every link to them.
+- **Store images in `images/`** and link them with relative paths: `images/architecture.png` from the README, `../images/architecture.png` from a page in `docs/`.
+- **Link between pages with relative paths** that include `.md`, e.g. `[Syntax basics](02-syntax-basics.md)`. Relative links keep working in forks, on other branches and in local previews.
+- **Start each page in `docs/` with a navigation line** linking back to the home page and to the previous and next pages:
+
+  ```markdown
+  [← Topic wiki](../README.md) | [Previous: First page](01-first-page.md) | [Next: Third page →](03-third-page.md)
+  ```
+
+A small topic can be a single `README.md`; split into pages once it gets long.
 
 ## Editors and preview
 
@@ -76,4 +92,4 @@ docs/
 
 ---
 
-[← Back to wiki home](../README.md)
+[← Markdown wiki](../README.md) | [Next: Syntax basics →](02-syntax-basics.md)

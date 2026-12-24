@@ -1,5 +1,7 @@
 # Best practices
 
+[← Markdown wiki](../README.md) | [Previous: Diagrams and media](04-diagrams-and-media.md) | [Next: Styling and rendering →](06-styling-and-rendering.md)
+
 Write Markdown that reads cleanly as plain text, renders the same everywhere, and produces small, reviewable diffs. These rules match the defaults of the markdownlint linter, so most can be checked automatically.
 
 ## Structure
@@ -13,17 +15,17 @@ Write Markdown that reads cleanly as plain text, renders the same everywhere, an
 
 ## Consistent syntax
 
-Pick one style for each element and use it everywhere.
+Markdown often offers two or three ways to write the same thing. Pick one style for each element and use it everywhere, so files look alike and a linter can check them.
 
-| Element | Use | Instead of |
-| --- | --- | --- |
-| Headings | `## Heading` (ATX) | Underlined `---` (setext) |
-| Bullets | `-` | `*` or `+` |
-| Bold | `**text**` | `__text__` |
-| Italic | `*text*` | `_text_` |
-| Code blocks | Fenced with a language tag | Indented by 4 spaces |
-| Horizontal rule | `---` | `***`, `___` |
-| Line break | Trailing `\` | Two trailing spaces |
+| Element | Use | Instead of | Why |
+| --- | --- | --- | --- |
+| Headings | `## Heading` (**ATX** style: leading `#` marks) | Text underlined with `===` or `---` (**setext** style) | Setext covers only two levels, and a `---` underline is easy to confuse with a horizontal rule |
+| Bullets | `-` | `*` or `+` | Mixing markers in one list starts a new list in CommonMark; `*` also looks like emphasis |
+| Bold | `**text**` | `__text__` | Underscores don't work inside words |
+| Italic | `*text*` | `_text_` | Same reason as bold |
+| Code blocks | Fenced with a language tag | Indented by 4 spaces | An indented block can't take a language tag for highlighting, and inside a list its indentation is ambiguous |
+| Horizontal rule | `---` | `***`, `___` | One style is easier to search for and lint |
+| Line break | Trailing `\` | Two trailing spaces | Trailing spaces are invisible, and editors often trim them on save |
 
 ## Whitespace
 
@@ -89,11 +91,16 @@ A starting `.markdownlint.jsonc`:
 {
   "default": true,
   "MD013": false,
-  "MD033": { "allowed_elements": ["details", "summary", "kbd", "br", "img"] }
+  "MD033": {
+    "allowed_elements": [
+      "details", "summary", "kbd", "br", "img", "sub", "sup",
+      "abbr", "p", "picture", "source", "video", "a"
+    ]
+  }
 }
 ```
 
-`MD013` (line length) is off so semantic line breaks or no-wrap both pass; `MD033` allows the few HTML tags this wiki permits.
+`MD013` (line length) is off so semantic line breaks or no-wrap both pass; `MD033` allows only the HTML tags this wiki recommends somewhere: collapsible sections, keys, line breaks in tables, sized or centered images, sub- and superscript, abbreviations, light and dark images, and video (`a` is for the fallback link inside `<video>`).
 
 ## Pre-publish checklist
 
@@ -107,4 +114,4 @@ A starting `.markdownlint.jsonc`:
 
 ---
 
-[← Back to wiki home](../README.md)
+[← Markdown wiki](../README.md) | [Previous: Diagrams and media](04-diagrams-and-media.md) | [Next: Styling and rendering →](06-styling-and-rendering.md)

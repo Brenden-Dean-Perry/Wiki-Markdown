@@ -1,5 +1,7 @@
 # Templates
 
+[← Markdown wiki](../README.md) | [Previous: Styling and rendering](06-styling-and-rendering.md) | [Next: Troubleshooting →](08-troubleshooting.md)
+
 Copy one of these to start a new file, then replace every `<placeholder>`. Each follows the rules in [Best practices](05-best-practices.md).
 
 ## README
@@ -59,9 +61,9 @@ One task, start to finish. The title starts with a verb.
 
 1. <First action.>
 
-    ```bash
-    <command>
-    ```
+   ```bash
+   <command>
+   ```
 
 2. <Second action.>
 3. <Third action.>
@@ -146,4 +148,4 @@ Newest version first, in the [Keep a Changelog](https://keepachangelog.com) form
 
 ---
 
-[← Back to wiki home](../README.md)
+[← Markdown wiki](../README.md) | [Previous: Styling and rendering](06-styling-and-rendering.md) | [Next: Troubleshooting →](08-troubleshooting.md)

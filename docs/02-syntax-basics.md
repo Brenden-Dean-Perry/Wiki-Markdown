@@ -1,5 +1,7 @@
 # Syntax basics
 
+[← Markdown wiki](../README.md) | [Previous: Creating Markdown files](01-creating-files.md) | [Next: Extended syntax →](03-extended-syntax.md)
+
 These are the CommonMark elements every renderer supports. Each one shows the source to type and a note on how it behaves.
 
 ## Paragraphs and line breaks
@@ -27,7 +29,7 @@ Use `#` through `######` followed by a space. Always put a blank line before and
 ### Subsection (H3)
 ```
 
-The underline style (`===` / `---` under text) also works but only for H1 and H2; prefer `#` for consistency.
+The underline style (`===` or `---` under a line of text) also works, but only for H1 and H2, and a `---` underline is easy to mistake for a horizontal rule. Prefer `#`.
 
 ## Emphasis
 
@@ -46,15 +48,15 @@ Unordered lists use `-`, `*` or `+`; pick `-` and stick with it. Ordered lists u
 ```markdown
 - Apples
 - Oranges
-    - Blood oranges
-    - Navel oranges
+  - Blood oranges
+  - Navel oranges
 
 1. Install
 2. Configure
 3. Run
 ```
 
-- Indent nested items so they line up under the parent’s text (2 spaces for `-`, 3 for `1.`; 4 also works in most renderers).
+- Indent nested items so they line up under the parent’s text: 2 spaces under `- `, 3 under `1. `. CommonMark decides what belongs to a list item by where the item’s text starts, so lining up with it is always correct. Many renderers also accept 4 spaces, but the markdownlint default (rule MD007) expects 2 for bullets.
 - Ordered lists start at the first number you write. Writing `1.` on every line is valid and keeps diffs small when you reorder.
 - To put a paragraph or code block inside a list item, indent it to the same level as the item’s text.
 
@@ -79,7 +81,7 @@ Reference-style links keep long URLs out of paragraphs; put the definitions at t
 Same as a link with a leading `!`. The text in brackets is the alt text read by screen readers.
 
 ```markdown
-![Architecture diagram showing the API and database](assets/images/architecture.png)
+![Architecture diagram showing the API and database](images/architecture.png)
 ```
 
 Standard Markdown has no size option. Use an HTML `<img>` tag when you need a width: `<img src="logo.png" alt="Logo" width="200">`.
@@ -178,4 +180,4 @@ Comments are still visible to anyone who reads the source, so never put secrets 
 
 ---
 
-[← Back to wiki home](../README.md)
+[← Markdown wiki](../README.md) | [Previous: Creating Markdown files](01-creating-files.md) | [Next: Extended syntax →](03-extended-syntax.md)

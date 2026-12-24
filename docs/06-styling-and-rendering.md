@@ -1,5 +1,7 @@
 # Styling and rendering
 
+[← Markdown wiki](../README.md) | [Previous: Best practices](05-best-practices.md) | [Next: Templates →](07-templates.md)
+
 Markdown describes structure; the renderer and its CSS decide how it looks. Control style through the renderer’s theme or a stylesheet, not by adding HTML and inline styles to your files.
 
 ## How rendering works
@@ -104,4 +106,4 @@ The language tag on a fenced block picks the highlighter grammar; the theme pick
 
 ---
 
-[← Back to wiki home](../README.md)
+[← Markdown wiki](../README.md) | [Previous: Best practices](05-best-practices.md) | [Next: Templates →](07-templates.md)
